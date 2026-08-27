@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu - Bella Storia Cannes</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fefefe;
+    }
+    /* Header */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px 0;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family:'Times New Roman', Times, serif ;
+  font-size: 28px;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  color: #111;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+    section {
+      margin: 60px auto;
+      width: 90%;
+      max-width: 1200px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2em;
+      color: #c0392b;
+      margin-bottom: 20px;
+    }
+
+    .carousel-wrapper {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .carousel {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+      scroll-behavior: smooth;
+      overflow-x: auto;
+      scrollbar-width: none; /* Firefox */
+      -ms-overflow-style: none;  /* IE 10+ */
+    }
+    .carousel::-webkit-scrollbar {
+      display: none; /* Safari and Chrome */
+    }
+
+    .item {
+      flex: 0 0 80%;
+      max-width: 300px;
+      margin: 0 10px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      scroll-snap-align: center;
+    }
+
+    .item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .info {
+      padding: 15px;
+    }
+
+    .info h3 {
+      margin: 10px 0 5px;
+      font-size: 1.2em;
+      color: #2c3e50;
+    }
+
+    .price {
+      color: #27ae60;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .price:hover {
+      color: #16a085;
+    }
+
+    .order-btn {
+      margin-top: 10px;
+      background: #e74c3c;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .order-btn:hover {
+      background: #c0392b;
+    }
+
+    .nav-btn {
+      position: absolute;
+      top: 40%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.5);
+      color: white;
+      border: none;
+      font-size: 2em;
+      cursor: pointer;
+      padding: 10px;
+      z-index: 2;
+      border-radius: 50%;
+      user-select: none;
+    }
+
+    .nav-left {
+      left: 5px;
+    }
+
+    .nav-right {
+      right: 5px;
+    }
+
+    @media screen and (max-width: 768px) {
+      .item {
+        flex: 0 0 90%;
+      }
+      .nav-btn {
+        font-size: 1.5em;
+        padding: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">Menu Bella Storia</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="1.html">Accueil</a></li>
+          <li><a href="2.html">Menu</a></li>
+          <li><a href="3.html">Réservation</a></li>
+          <li><a href="4.html">À propos</a></li>
+          <li><a href="6.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+<!-- --- SECTION PIZZA --- -->
+<section>
+  <h2>Pizza</h2>
+  <div class="carousel-wrapper" style="position:relative;">
+    <button class="nav-btn nav-left" onclick="scrollCarousel(this, -1)">‹</button>
+    <div class="carousel" tabindex="0">
+      <div class="item">
+        <img src="P1.jpg" alt="Pizza Margherita" />
+        <div class="info">
+          <h3>Pizza Margherita</h3>
+          <div class="price">12 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="P2.webp" alt="Pizza 4 Fromages" />
+        <div class="info">
+          <h3>Pizza 4 Fromages</h3>
+          <div class="price">10 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="P3.jpg" alt="Pizza Regina" />
+        <div class="info">
+          <h3>Pizza Regina</h3>
+          <div class="price">14 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="P4.jpg" alt="Pizza Napolitaine" />
+        <div class="info">
+          <h3>Pizza Napolitaine</h3>
+          <div class="price">13 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="P5.jpg" alt="Pizza Végétarienne" />
+        <div class="info">
+          <h3>Pizza Végétarienne</h3>
+          <div class="price">11 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="P6.jpg" alt="Pizza Végétarienne" />
+        <div class="info">
+          <h3>Quatro au fromaggi</h3>
+          <div class="price">12 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+    </div>
+    <button class="nav-btn nav-right" onclick="scrollCarousel(this, 1)">›</button>
+  </div>
+</section>
+
+<!-- --- SECTION SALADE --- -->
+<section>
+  <h2>Salade</h2>
+  <div class="carousel-wrapper" style="position:relative;">
+    <button class="nav-btn nav-left" onclick="scrollCarousel(this, -1)">‹</button>
+    <div class="carousel" tabindex="0">
+      <div class="item">
+        <img src="S1.jpeg" alt="Salade Niçoise" />
+        <div class="info">
+          <h3>Salade Niçoise</h3>
+          <div class="price">9 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="S3.jpeg" alt="Salade César" />
+        <div class="info">
+          <h3>Salade César</h3>
+          <div class="price">10 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="S4.jpeg" alt="Salade Grecque" />
+        <div class="info">
+          <h3>Salade Grecque</h3>
+          <div class="price">8 500 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="S5.jpeg" alt="Salade Avocat" />
+        <div class="info">
+          <h3>Salade Avocat</h3>
+          <div class="price">11 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="S6.jpeg" alt="Salade Fraîcheur" />
+        <div class="info">
+          <h3>Salade Fraîcheur</h3>
+          <div class="price">9 500 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="S7.jpeg" alt="Salade Fraîcheur" />
+        <div class="info">
+          <h3>Tomate-Mozza</h3>
+          <div class="price">10 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="S8.jpeg" alt="Salade Fraîcheur" />
+        <div class="info">
+          <h3>Végétale</h3>
+          <div class="price">95 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+    </div>
+    <button class="nav-btn nav-right" onclick="scrollCarousel(this, 1)">›</button>
+  </div>
+</section>
+
+<!-- --- SECTION PLAT DU JOUR --- -->
+<section>
+  <h2>Plat du jour</h2>
+  <div class="carousel-wrapper" style="position:relative;">
+    <button class="nav-btn nav-left" onclick="scrollCarousel(this, -1)">‹</button>
+    <div class="carousel" tabindex="0">
+      <div class="item">
+        <img src="1.jpeg" alt="Poulet Rôti" />
+        <div class="info">
+          <h3>Poulet Rôti</h3>
+          <div class="price">20 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="2.jpeg" alt="Boeuf Bourguignon" />
+        <div class="info">
+          <h3>Boeuf Bourguignon</h3>
+          <div class="price">25 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="6.jpeg" alt="Poisson Grillé" />
+        <div class="info">
+          <h3>Poisson Grillé</h3>
+          <div class="price">22 000 Ar</div>
+          <button class="order-btn">Commander</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="3.jpeg" alt="Lasagnes" />
+        <div class="info">
+          <h3>Lasagnes</h3>
+          <div class="price">20 000Ar</div>
+          <button class="order-btn">Commender</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="7.jpeg" alt="Steak Frites" />
+        <div class="info">
+          <h3>Steak Frites</h3>
+          <div class="price">15 000Ar</div>
+          <button class="order-btn">Commender</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="4.jpeg" alt="Ratatouille" />
+        <div class="info">
+          <h3>Ratatouille</h3>
+          <div class="price">12 000Ar</div>
+          <button class="order-btn">Commender</button>
+        </div>
+      </div>
+      <div class="item">
+        <img src="5.jpeg" alt="Gratin" />
+        <div class="info">
+          <h3>Gratin</h3>
+          <div class="price">13 5000Ar</div>
+          <button class="order-btn">Commender</button>
+        </div>
+      </div>
+      <button class="nav-btn nav-right" onclick="scrollCarousel(this, 1)">›</button>
+    </div>
+  </section>
+  <section>
+    <h2>Dessert</h2>
+    <div class="carousel-wrapper" style="position:relative;">
+      <button class="nav-btn nav-left" onclick="scrollCarousel(this, -1)">‹</button>
+      <div class="carousel" tabindex="0">
+        <div class="item">
+          <img src="D3.webp" alt="Tiramisu" />
+          <div class="info">
+            <h3>Tiramisu</h3>
+            <div class="price">8 000 Ar</div>
+            <button class="order-btn">Commander</button>
+          </div>
+        </div>
+        <div class="item">
+          <img src="D8.jpg" alt="Mousse Choco" />
+          <div class="info">
+            <h3>Mousse Choco</h3>
+            <div class="price">6 500 Ar</div>
+            <button class="order-btn">Commander</button>
+          </div>
+        </div>
+        <div class="item">
+          <img src="D5.jpg" alt="Panna Cotta" />
+          <div class="info">
+            <h3>Panna Cotta</h3>
+            <div class="price">6 000 Ar</div>
+            <button class="order-btn">Commander</button>
+          </div>
+        </div>
+        <div class="item">
+          <img src="D2.webp" alt="Crèmes Brûlée" />
+          <div class="info">
+            <h3>Crèmes Brûlée</h3>
+            <div class="price">7 5000Ar</div>
+            <button class="order-btn">Commender</button>
+          </div>
+        </div>
+        <div class="item">
+          <img src="D6.jpg" alt="Salade de Fruit" />
+          <div class="info">
+            <h3>Salades de Fruit</h3>
+            <div class="price">5 500Ar</div>
+            <button class="order-btn">Commender</button>
+          </div>
+        </div>
+        <button class="nav-btn nav-right" onclick="scrollCarousel(this, 1)">›</button>
+      </div>
+    </section>
+    <section>
+      <h2>Boissons</h2>
+      <div class="carousel-wrapper" style="position:relative;">
+        <button class="nav-btn nav-left" onclick="scrollCarousel(this, -1)">‹</button>
+        <div class="carousel" tabindex="0">
+          <div class="item">
+            <img src="B8.jpeg" alt="Ichnusa" />
+            <div class="info">
+              <h3>Ichnusa</h3>
+              <div class="price">30 000 Ar</div>
+              <button class="order-btn">Commander</button>
+            </div>
+          </div>
+          <div class="item">
+            <img src="B2.jpeg" alt="Costa Dorada" />
+            <div class="info">
+              <h3>Costa Dorada</h3>
+              <div class="price">30 000 Ar</div>
+              <button class="order-btn">Commander</button>
+            </div>
+          </div>
+          <div class="item">
+            <img src="B3.jpeg" alt="Corte de Bordo" />
+            <div class="info">
+              <h3>Corte de Bordo</h3>
+              <div class="price">35 000 Ar</div>
+              <button class="order-btn">Commander</button>
+            </div>
+          </div>
+          <div class="item">
+            <img src="B4.jpeg" alt="Mirto" />
+            <div class="info">
+              <h3>Mirto</h3>
+              <div class="price">20 000Ar</div>
+              <button class="order-btn">Commender</button>
+            </div>
+          </div>
+          <div class="item">
+            <img src="B6.jpeg" alt="Cannonaude Sardegna" />
+            <div class="info">
+              <h3>Cannonau de Sardegna</h3>
+              <div class="price">25 000Ar</div>
+              <button class="order-btn">Commender</button>
+            </div>
+          </div>
+          <div class="item">
+            <img src="B.jpeg" alt="Thé glacée" />
+            <div class="info">
+              <h3>Thé glacé</h3>
+              <div class="price">3 500Ar</div>
+              <button class="order-btn">Commender</button>
+            </div>
+          </div>
+          <button class="nav-btn nav-right" onclick="scrollCarousel(this, 1)">›</button>
+        </div>
+      </section>
+      <section>
+        <h2>Gâteau au Chocolat</h2>
+        <div class="carousel-wrapper" style="position:relative;">
+          <button class="nav-btn nav-left" onclick="scrollCarousel(this, -1)">‹</button>
+          <div class="carousel" tabindex="0">
+            <div class="item">
+              <img src="G1.jpeg" alt="Choco Fondant" />
+              <div class="info">
+                <h3>Choco Fondant</h3>
+                <div class="price">6 000 Ar</div>
+                <button class="order-btn">Commander</button>
+              </div>
+            </div>
+            <div class="item">
+              <img src="G11.jpeg" alt="Choco Noisette" />
+              <div class="info">
+                <h3>Choco Noisette</h3>
+                <div class="price">6 500 Ar</div>
+                <button class="order-btn">Commander</button>
+              </div>
+            </div>
+            <div class="item">
+              <img src="G3.jpeg" alt="Brownie" />
+              <div class="info">
+                <h3>Brownie</h3>
+                <div class="price">5 000 Ar</div>
+                <button class="order-btn">Commander</button>
+              </div>
+            </div>
+            <div class="item">
+              <img src="G25.jpeg" alt="Layer Cacke" />
+              <div class="info">
+                <h3>Layer Cacke</h3>
+                <div class="price">9 000Ar</div>
+                <button class="order-btn">Commender</button>
+              </div>
+            </div>
+            <div class="item">
+              <img src="G8.jpeg" alt="Moka" />
+              <div class="info">
+                <h3>Moka</h3>
+                <div class="price">6 800Ar</div>
+                <button class="order-btn">Commender</button>
+              </div>
+            </div>
+            <button class="nav-btn nav-right" onclick="scrollCarousel(this, 1)">›</button>
+          </div>
+        </section>
+
+  <script>
+    function scrollCarousel(button, direction) {
+      const wrapper = button.closest('.carousel-wrapper');
+      const carousel = wrapper.querySelector('.carousel');
+      const itemWidth = carousel.querySelector('.item').offsetWidth + 20; // 20px for margin
+      carousel.scrollBy({ left: direction * itemWidth, behavior: 'smooth' });
+    }
+  </script>
+  </body>
+</html>
+

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos - Bella Storia Cannes</title>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      color: #fff;
+      background-image: url(STORIA.PNG);
+      overflow-x: hidden;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 100;
+      backdrop-filter: blur(8px);
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 2rem;
+    }
+
+    header img {
+      height: 50px;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    .hero {
+      position: relative;
+      height: 100vh;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .hero video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      object-fit: cover;
+      z-index: -1;
+      border-radius: 30px;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.9));
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .overlay h1 {
+      font-size: 3rem;
+      color: #ffd700;
+      text-shadow: 2px 2px 6px #000;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .about-section {
+      max-width: 1000px;
+      margin: 100px auto;
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      text-align: center;
+    }
+
+    .about-section h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #ffd700;
+    }
+
+    .about-section p {
+      font-size: 1.2rem;
+      line-height: 1.8;
+      color: black;
+    }
+
+    @media screen and (max-width: 768px) {
+      header {
+        flex-direction: column;
+        padding: 10px 20px;
+      }
+
+      nav a {
+        margin: 10px;
+      }
+
+      .overlay h1 {
+        font-size: 2rem;
+      }
+
+      .about-section h2 {
+        font-size: 2rem;
+      }
+
+      .about-section p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="BELLA.jpg" alt="Bella Storia Logo">
+    <nav>
+      <a href="1.html">Accueil</a>
+      <a href="2.html">Menu</a>
+      <a href="3.html">Réservation</a>
+      <a href="4.html">A propos</a>
+      <a href="6.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <video autoplay muted loop>
+      <source src="oui.mp4" type="video/mp4">
+      Votre navigateur ne supporte pas la vidéo.
+    </video>
+    <div class="overlay">
+      <h1>Bienvenue chez Bella Storia Cannes</h1>
+    </div>
+  </section>
+
+  <section class="about-section" data-aos="fade-up">
+    <h2>Notre Histoire</h2>
+    <p>
+      Bella Storia est née d’un rêve simple : marier l’élégance de Cannes avec la chaleur des traditions italiennes.  
+      Dans un décor raffiné, chaque plat est une ode à la passion, à l’authenticité et à la créativité.  
+      Nous avons conçu un lieu d’exception pour faire vivre à chaque client un instant mémorable.  
+      Entrez dans notre univers, vivez votre propre Bella Storia.
+    </p>
+  </section>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+</body>
+</html>

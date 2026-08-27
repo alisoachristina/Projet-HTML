@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez Bella Storia - Restaurant Italien à Cannes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+    <style>
+        /* Variables pour les couleurs */
+:root {
+    --primary-color: #A62C2C; /* Rouge bordeaux pour Bella Storia */
+    --secondary-color: #F8D78C; /* Beige/Jaune clair */
+    --text-color: #333;
+    --light-text-color: #f4f4f4;
+    --bg-light: #f9f9f9;
+    --bg-dark: #222;
+}
+
+body {
+    font-family: 'Georgia', serif; /* Police élégante */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color:#8a2525;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif; /* Police d'en-tête distinctive */
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #8a2525; /* Nuance plus foncée au survol */
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--light-text-color);
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #8a2525;
+}
+
+/* Header et Navigation */
+header {
+    background-color: var(--bg-dark);
+    color: var(--light-text-color);
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.logo a {
+    color: var(--light-text-color);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    color: var(--light-text-color);
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.nav-links a:hover {
+    color: var(--secondary-color);
+}
+
+.nav-links a.active::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--secondary-color);
+}
+
+.burger {
+    display: none;
+    cursor: pointer;
+}
+
+.burger div {
+    width: 25px;
+    height: 3px;
+    background-color: var(--light-text-color);
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Hero Section */
+.hero-contact {
+    background: url('images/hero_contact_bg.jpg') no-repeat center center/cover; /* Mettez une belle image de fond ici */
+    color: var(--light-text-color);
+    text-align: center;
+    padding: 100px 20px;
+    height: 300px; /* Ajustez la hauteur selon votre préférence */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+.hero-contact h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    color: var(--light-text-color);
+}
+
+.hero-contact p {
+    font-size: 1.2rem;
+    max-width: 700px;
+}
+
+/* Sections de Contenu */
+section {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-info-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.contact-info-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    padding: 30px;
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.contact-info-card h2 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.contact-info-card p, .contact-info-card ul {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    line-height: 1.8;
+}
+
+.contact-info-card i {
+    color: var(--primary-color);
+    margin-right: 10px;
+    font-size: 1.3em;
+}
+
+.contact-info-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.map-container {
+    height: 300px;
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.social-media {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-media a {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    transition: transform 0.3s ease;
+}
+
+.social-media a:hover {
+    color: #8a2525;
+    transform: translateY(-5px);
+}
+
+/* Formulaire de contact */
+.contact-form-section {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    padding: 40px;
+    margin-top: 40px;
+    margin-bottom: 60px;
+}
+
+.contact-form-section h2 {
+    margin-bottom: 30px;
+}
+
+.contact-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group:nth-child(5) { /* Message */
+    grid-column: 1 / -1; /* Prend toute la largeur */
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box; /* Pour inclure le padding dans la largeur */
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.button-submit {
+    grid-column: 1 / -1; /* Prend toute la largeur */
+    background-color: var(--primary-color);
+    color: var(--light-text-color);
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.button-submit:hover {
+    background-color: #8a2525;
+    transform: translateY(-2px);
+}
+
+/* Carrousel */
+.carousel-section {
+    background-color: var(--secondary-color);
+    padding: 80px 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 60px;
+}
+
+.carousel-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+.swiper-container {
+    width: 100%;
+    max-width: 1000px;
+    height: 400px; /* Ajustez la hauteur selon vos images */
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    width: 10%;
+    height: 10%;
+    object-fit: cover; /* Assure que l'image couvre l'espace sans distorsion */
+    border-radius: 10px;
+}
+
+/* Navigation et pagination Swiper */
+.swiper-button-next, .swiper-button-prev {
+    color: var(--primary-color) !important;
+    font-size: 1.5em !important;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: var(--primary-color) !important;
+}
+
+/* Footer */
+footer {
+    background-color: var(--bg-dark);
+    color: var(--light-text-color);
+    padding: 40px 20px 20px;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto 30px;
+    gap: 30px;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: bold;
+    flex-basis: 100%; /* Prend toute la largeur sur petits écrans */
+    margin-bottom: 20px;
+}
+
+.footer-address, .footer-links, .footer-social {
+    flex: 1;
+    min-width: 200px;
+    text-align: left;
+}
+
+.footer-links h3, .footer-social h3 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: var(--light-text-color);
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--secondary-color);
+}
+
+.footer-social a {
+    color: var(--light-text-color);
+    font-size: 1.8rem;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-social a:hover {
+    color: var(--secondary-color);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .hero-contact h1 {
+        font-size: 3rem;
+    }
+    .contact-info-card {
+        min-width: 280px;
+    }
+    .swiper-container {
+        height: 350px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        position: fixed;
+        right: 0;
+        top: 0;
+        height: 100vh;
+        background-color: var(--bg-dark);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 60%;
+        transform: translateX(100%);
+        transition: transform 0.5s ease-in;
+        z-index: 999;
+        padding-top: 80px;
+    }
+
+    .nav-links li {
+        opacity: 0;
+        margin: 20px 0;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .nav-active {
+        transform: translateX(0%);
+    }
+
+    .hero-contact {
+        padding: 80px 20px;
+        height: 250px;
+    }
+
+    .hero-contact h1 {
+        font-size: 2.5rem;
+    }
+
+    .contact-info-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-info-card {
+        width: 90%;
+        min-width: unset;
+    }
+
+    .contact-form {
+        grid-template-columns: 1fr;
+    }
+
+    .button-submit {
+        width: 100%;
+    }
+
+    .swiper-container {
+        height: 300px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-address, .footer-links, .footer-social {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .footer-logo {
+        margin-bottom: 30px;
+    }
+}
+
+@keyframes navLinkFade {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+.toggle .line1 {
+    transform: rotate(-45deg) translate(-5px, 6px);
+}
+.toggle .line2 {
+    opacity: 0;
+}
+.toggle .line3 {
+    transform: rotate(45deg) translate(-5px, -6px);
+}
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">Bella Storia</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="1.html">Accueil</a></li>
+                <li><a href="2.html">Menu</a></li>
+                <li><a href="3.html">Réservation</a></li>
+                <li><a href="4.html" class="active">A propos</a></li>
+                <li><a href="6.html" class="button">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-contact">
+            <h1>Contactez-nous</h1>
+            <p>Nous sommes ravis de vous accueillir et de répondre à toutes vos questions.</p>
+        </section>
+
+        <section class="contact-info-section">
+            <div class="contact-info-card">
+                <h2>Où nous trouver</h2>
+                <p><i class="fas fa-map-marker-alt"></i> 12 Rue des Oliviers, 06400 Cannes, France</p>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11516.488034509457!2d7.012351478546522!3d43.551322987178125!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12cdd949a4f4d2f7%3A0x8e5b4e7e6f3f0e0!2sCannes!5e0!3m2!1sfr!2sfr!4v1678912345678!5m2!1sfr!2sfr" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <div class="contact-info-card">
+                <h2>Informations de contact</h2>
+                <p><i class="fas fa-phone-alt"></i> <a href="tel:+33493456789">+33 4 93 45 67 89</a></p>
+                <p><i class="fas fa-envelope"></i> <a href="mailto:Email:bellastoria-cannes@gmail.com">Email: bellastoria-cannes@gmail.com</a></p>
+                <h3>Horaires d'ouverture</h3>
+                <ul>
+                    <li>Lundi - Samedi : 12h00 - 14h30 / 19h00 - 22h30</li>
+                    <li>Dimanche : Fermé</li>
+                </ul>
+                <div class="social-media">
+                    <a href="https://www.facebook.com/bellastoriacannes" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/bellastoriacannes" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tripadvisor.fr/Restaurant_Review-g187220-d1234567-Reviews-Bella_Storia-Cannes_French_Riviera_Cote_d_Azur_Provence_Alpes_Cote_d_Azur.html" target="_blank" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form-section">
+            <h2>Envoyez-nous un message</h2>
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nom complet</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Adresse email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Téléphone (optionnel)</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="subject">Sujet</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Votre message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                <button type="submit" class="button-submit">Envoyer le message</button>
+            </form>
+        </section>
+
+        <section class="carousel-section">
+            <h2>Découvrez notre ambiance</h2>
+            <div class="swiper-container mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="I3.jpg" alt="Intérieur du restaurant Bella Storia"></div>
+                    <div class="swiper-slide"><img src="T5.jpeg" alt="Plat du restaurant Bella Storia"></div>
+                    <div class="swiper-slide"><img src="RRRRR.webp" alt="Terrasse du restaurant Bella Storia"></div>
+                    <div class="swiper-slide"><img src="BELLA2.webp" alt="Équipe du restaurant Bella Storia"></div>
+                    <div class="swiper-slide"><img src="I2.webp" alt="Ambiance intérieure Bella Storia"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </section>
+    </main>
+  </script>
+</body>
+</html>
+
+

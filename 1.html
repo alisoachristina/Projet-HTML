@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bella Storia - Accueil</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+      /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #111;
+}
+
+/* Header */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px 0;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family:'Times New Roman', Times, serif ;
+  font-size: 28px;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  color: #111;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #f39c12;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.slide {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+}
+
+.slide.active {
+  opacity: 3;
+}
+
+.overlay {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+  background: rgba(0, 0, 0, 0.3);
+  color: #fff;
+  backdrop-filter: blur(2px);
+}
+
+.overlay h1 {
+  font-size: 3.5em;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.overlay p {
+  font-size: 1.2em;
+  max-width: 700px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 12px 30px;
+  background-color: #f39c12;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 25px;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #e67e22;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    position: absolute;
+    background: rgba(0, 0, 0, 0.95);
+    top: 80px;
+    right: 20px;
+    padding: 20px;
+    display: none;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .overlay h1 {
+    font-size: 2.2em;
+  }
+
+  .overlay p {
+    font-size: 1em;
+  }
+}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">Bella Storia</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="1.html">Accueil</a></li>
+          <li><a href="2.html">Menu</a></li>
+          <li><a href="3.html">Réservation</a></li>
+          <li><a href="4.html">À propos</a></li>
+          <li><a href="6.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="carousel">
+      <div class="slide active" style="background-image: url('fond1.webp');"></div>
+      <div class="slide" style="background-image: url('fond2.webp');"></div>
+      <div class="slide" style="background-image: url('fond3.webp');"></div>
+    </div>
+    <div class="overlay">
+      <h1>Bienvenue chez Bella Storia</h1>
+      <p>Vivez une expérience culinaire italienne unique à Cannes.</p>
+      <a href="2.html" class="btn">Découvrir le menu</a>
+    </div>
+  </section>
+
+  <script src="1.js">
+      let index = 0;
+const slides = document.querySelectorAll(".slide");
+
+function showSlides() {
+  slides.forEach(slide => slide.classList.remove("active"));
+  slides[index].classList.add("active");
+  index = (index + 1) % slides.length;
+}
+
+setInterval(showSlides, 5000);
+  </script>
+</body>
+</html>
+
